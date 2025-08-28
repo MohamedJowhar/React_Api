@@ -1,13 +1,112 @@
+/* Get_delete.css */
+
+/* General page styling */
 body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+    font-family:sans-serif;
+    background-color: #f4f7f9;
+    margin: 0;
+    padding: 20px;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+/* Heading */
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* Table styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #fff;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    border-radius: 8px;
+
+}
+
+/* Table header */
+thead th {
+    background-color: #007bff;
+    color: #fff;
+   
+    padding: 12px;
+    font-weight: 600;
+}
+
+/* Table body */
+tbody td {
+    padding: 12px;
+   text-align: center;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+/* Hover effect on rows */
+tbody tr:hover {
+    background-color: #f1f5f9;
+  
+}
+
+/* Delete button */
+button {
+    background-color: #ff4d4f;
+    color: #fff;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #d9363e;
+}
+
+/* Loading paragraph */
+p {
+    text-align: center;
+    font-size: 18px;
+    color: #555;
+}
+/* Form container */
+.user-form {
+  display: flex;
+
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+/* Input fields */
+.user-form input {
+  padding: 10px 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  width: 200px;
+  transition: 0.3s;
+}
+
+.user-form input:focus {
+  border-color: #007bff;
+  outline: none;
+  box-shadow: 0 0 5px rgba(0,123,255,0.5);
+}
+
+/* Submit button */
+.user-form button {
+  padding: 10px 20px;
+  background-color: #28a745;
+  color: #fff;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.user-form button:hover {
+  background-color: #218838;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
 }
